@@ -66,10 +66,10 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             </div>
             <div className="teacher-badge-row">
               <span className="teacher-pill teacher-pill--gold">
-                {isEn ? "Ph.D. • Senior Lecturer" : "Tiến sĩ • Giảng viên chính"}
+                {isEn ? "English Exam Prep" : "Luyện thi Tiếng Anh"}
               </span>
               <span className="teacher-pill teacher-pill--dark">
-                {isEn ? "29 Years Experience" : "29 năm kinh nghiệm"}
+                {isEn ? "Grade 3 → Uni • IELTS • TOEIC" : "Lớp 3 → ĐH • IELTS • TOEIC"}
               </span>
             </div>
           </div>
@@ -90,8 +90,8 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             </p>
             <p className="teacher-lead">
               {isEn
-                ? "With 29 years of English teaching experience, Dr. Thanh Phuong directly authors exclusive curricula and guides students to top exam results from Primary School to University entrance, IELTS, TOEIC, and B2."
-                : "Với 29 năm kinh nghiệm giảng dạy Tiếng Anh, cô trực tiếp biên soạn giáo trình độc quyền và dẫn dắt học sinh, sinh viên chinh phục các kỳ thi từ bậc Tiểu học đến Đại học, IELTS, TOEIC và B2."}
+                ? "Directly authoring exclusive curricula and guiding students to top exam results from Primary School to University entrance, IELTS, TOEIC, and B2."
+                : "Trực tiếp biên soạn giáo trình độc quyền và dẫn dắt học sinh, sinh viên chinh phục các kỳ thi từ bậc Tiểu học đến Đại học, IELTS, TOEIC và B2."}
             </p>
 
             {/* Quick KPI metrics from poster */}
@@ -143,30 +143,10 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             </span>
             <h2 id="research-heading" className="teacher-card-title">
               {isEn
-                ? "Academic Research & Publications"
-                : "Học vị, kinh nghiệm & công trình NCKH"}
+                ? "Research & Published Works"
+                : "Các công trình nghiên cứu khoa học"}
             </h2>
             <ul className="teacher-check-list">
-              <li>
-                <strong>
-                  {isEn
-                    ? "Deputy Director, Center for Foreign Languages and International Training Cooperation"
-                    : "Phó Giám đốc Trung tâm Ngoại ngữ và liên kết đào tạo quốc tế"}
-                </strong>{" "}
-                —{" "}
-                {isEn
-                  ? "Electric Power University (EPU)."
-                  : "Trường Đại học Điện lực."}
-              </li>
-              <li>
-                <strong>
-                  {isEn ? "Ph.D., Senior Lecturer" : "Tiến sĩ, Giảng viên chính"}
-                </strong>{" "}
-                —{" "}
-                {isEn
-                  ? "29 years of experience teaching English across levels."
-                  : "29 năm kinh nghiệm giảng dạy Tiếng Anh."}
-              </li>
               <li>
                 <strong>40 {isEn ? "research articles" : "bài báo khoa học"}</strong>{" "}
                 {isEn
