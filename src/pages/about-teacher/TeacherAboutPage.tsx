@@ -86,7 +86,7 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             <p className="teacher-position">
               {isEn
                 ? "Ph.D., Senior Lecturer • Deputy Director, Center for Foreign Languages and International Training Cooperation — Electric Power University (EPU)"
-                : "Tiến sĩ, Giảng viên chính • Phó Giám đốc Trung tâm Ngoại ngữ và Liên kết đào tạo quốc tế — Đại học Điện lực"}
+                : "Tiến sĩ, Giảng viên chính • Phó Giám đốc Trung tâm Ngoại ngữ và liên kết đào tạo quốc tế — Đại học Điện lực"}
             </p>
             <p className="teacher-lead">
               {isEn
@@ -151,7 +151,7 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
                 <strong>
                   {isEn
                     ? "Deputy Director, Center for Foreign Languages and International Training Cooperation"
-                    : "Phó Giám đốc Trung tâm Ngoại ngữ và Liên kết đào tạo quốc tế"}
+                    : "Phó Giám đốc Trung tâm Ngoại ngữ và liên kết đào tạo quốc tế"}
                 </strong>{" "}
                 —{" "}
                 {isEn
@@ -207,8 +207,8 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             </h2>
             <p className="teacher-card-intro">
               {isEn
-                ? "Exclusive, regularly updated materials closely following each Unit of the new textbooks, workbooks, and latest national exam formats:"
-                : "Tài liệu cập nhật, độc quyền bám sát theo từng Unit chương trình SGK mới, sách BT và mẫu đề thi mới toàn quốc:"}
+                ? "Exclusive, regularly updated materials closely following each Unit of the new textbooks, workbooks, the latest national exam formats, and test content for each skill across domestic and international exams:"
+                : "Tài liệu cập nhật, độc quyền bám sát theo từng Unit chương trình SGK mới, sách BT, mẫu đề thi mới toàn quốc và nội dung đề thi từng kỹ năng trong nước và quốc tế:"}
             </p>
 
             <div className="teacher-chip-cloud">
