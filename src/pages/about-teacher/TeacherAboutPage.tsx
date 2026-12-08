@@ -179,8 +179,8 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             </h2>
             <p className="teacher-card-intro">
               {isEn
-                ? "Updated materials closely following each Unit of the new textbooks, workbooks, latest national exam formats, and test content for each skill across domestic and international exams:"
-                : "Tài liệu cập nhật bám sát theo từng Unit chương trình SGK mới, sách BT, mẫu đề thi mới toàn quốc và nội dung đề thi từng kỹ năng trong nước và quốc tế:"}
+                ? "Updated materials closely following each Unit of the new textbooks, workbooks, and the latest national and international exam formats for every skill:"
+                : "Tài liệu cập nhật bám sát theo từng Unit chương trình SGK mới, sách BT, mẫu đề thi mới toàn quốc và quốc tế, bám sát nội dung đề thi từng kỹ năng:"}
             </p>
 
             <div className="teacher-chip-cloud">
