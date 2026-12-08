@@ -64,21 +64,13 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
                 className="teacher-photo"
               />
             </div>
-            <div className="teacher-badge-row">
-              <span className="teacher-pill teacher-pill--gold">
-                {isEn ? "English Exam Prep" : "Luyện thi Tiếng Anh"}
-              </span>
-              <span className="teacher-pill teacher-pill--dark">
-                {isEn ? "Grade 3 → Uni • IELTS • TOEIC" : "Lớp 3 → ĐH • IELTS • TOEIC"}
-              </span>
-            </div>
           </div>
 
           <div className="teacher-hero-info-col">
             <span className="teacher-kicker">
               {isEn
-                ? "ENGLISH EXAM PREPARATION • GRADE 3 TO UNIVERSITY, IELTS, TOEIC, B2"
-                : "LUYỆN THI TIẾNG ANH • TỪ LỚP 3 → ĐẠI HỌC, IELTS, TOEIC, B2"}
+                ? "ENGLISH EXAM PREPARATION CENTER • HANOI"
+                : "TRUNG TÂM LUYỆN THI TIẾNG ANH • HÀ NỘI"}
             </span>
             <h1 id="teacher-heading" className="teacher-title">
               {isEn ? "Dr. Thanh Phuong" : "Cô Thanh Phương"}
@@ -90,8 +82,8 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             </p>
             <p className="teacher-lead">
               {isEn
-                ? "Directly authoring exclusive curricula and guiding students to top exam results from Primary School to University entrance, IELTS, TOEIC, and B2."
-                : "Trực tiếp biên soạn giáo trình độc quyền và dẫn dắt học sinh, sinh viên chinh phục các kỳ thi từ bậc Tiểu học đến Đại học, IELTS, TOEIC và B2."}
+                ? "Exam preparation from Grade 3 to University entrance, IELTS, TOEIC, and B2 with updated exclusive curricula and structured methodology."
+                : "Luyện thi Tiếng Anh từ Lớp 3 → Đại học, IELTS, TOEIC và B2 — giảng dạy trực tiếp với giáo trình cập nhật, bài bản và sát đề thi."}
             </p>
 
             {/* Quick KPI metrics from poster */}
@@ -139,16 +131,16 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
         <div className="teacher-main-grid">
           <section className="teacher-card" aria-labelledby="research-heading">
             <span className="teacher-card-kicker">
-              {isEn ? "ACADEMIC CREDENTIALS" : "CÔNG TRÌNH NGHIÊN CỨU KHOA HỌC"}
+              {isEn ? "RESEARCH & PUBLICATIONS" : "NGHIÊN CỨU & XUẤT BẢN"}
             </span>
             <h2 id="research-heading" className="teacher-card-title">
               {isEn
-                ? "Research & Published Works"
-                : "Các công trình nghiên cứu khoa học"}
+                ? "Research Projects & Books"
+                : "Các công trình NCKH"}
             </h2>
             <ul className="teacher-check-list">
               <li>
-                <strong>40 {isEn ? "research articles" : "bài báo khoa học"}</strong>{" "}
+                <strong>40 {isEn ? "research articles" : "bài báo"}</strong>{" "}
                 {isEn
                   ? "on English teaching methodology, quality management, quality accreditation, and education."
                   : "về các lĩnh vực Phương pháp giảng dạy Tiếng Anh, Quản lý chất lượng, Kiểm định chất lượng, giáo dục..."}
@@ -178,17 +170,17 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
 
           <section className="teacher-card" aria-labelledby="curriculum-heading">
             <span className="teacher-card-kicker">
-              {isEn ? "CURRICULUM & METHODOLOGY" : "TÀI LIỆU ĐỘC QUYỀN & PHƯƠNG PHÁP"}
+              {isEn ? "CURRICULUM & METHODOLOGY" : "CHƯƠNG TRÌNH ĐÀO TẠO"}
             </span>
             <h2 id="curriculum-heading" className="teacher-card-title">
               {isEn
-                ? "Exclusive Study Materials & Modern Classroom"
-                : "Tài liệu cập nhật & môi trường học tập"}
+                ? "Exclusive Materials & Modern Classroom"
+                : "Tài liệu độc quyền & Phương pháp giảng dạy"}
             </h2>
             <p className="teacher-card-intro">
               {isEn
-                ? "Exclusive, regularly updated materials closely following each Unit of the new textbooks, workbooks, the latest national exam formats, and test content for each skill across domestic and international exams:"
-                : "Tài liệu cập nhật, độc quyền bám sát theo từng Unit chương trình SGK mới, sách BT, mẫu đề thi mới toàn quốc và nội dung đề thi từng kỹ năng trong nước và quốc tế:"}
+                ? "Updated materials closely following each Unit of the new textbooks, workbooks, latest national exam formats, and test content for each skill across domestic and international exams:"
+                : "Tài liệu cập nhật bám sát theo từng Unit chương trình SGK mới, sách BT, mẫu đề thi mới toàn quốc và nội dung đề thi từng kỹ năng trong nước và quốc tế:"}
             </p>
 
             <div className="teacher-chip-cloud">
@@ -201,7 +193,7 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
                   : "4 kỹ năng: Nghe, Nói, Đọc, Viết"}
               </span>
               <span className="teacher-skill-chip">
-                {isEn ? "Interactive learning games..." : "Trò chơi tương tác..."}
+                {isEn ? "Interactive games..." : "Trò chơi..."}
               </span>
             </div>
 
@@ -209,26 +201,23 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
               <li>
                 <strong>
                   {isEn
-                    ? "Mid-term & final term practice exams"
-                    : "Đề ôn giữa kỳ, cuối học kỳ"}
-                </strong>{" "}
-                {isEn
-                  ? "and intensive IELTS / TOEIC / University entrance & B2 prep."
-                  : "cùng hệ thống đề luyện thi chuyển cấp, Đại học, IELTS, TOEIC, B2."}
+                    ? "Mid-term & final term revision tests."
+                    : "Đề ôn giữa kỳ, cuối HK."}
+                </strong>
               </li>
               <li>
                 <strong>
-                  {isEn ? "Modern teaching methods:" : "Phương pháp giảng dạy hiện đại:"}
+                  {isEn ? "Modern teaching methods:" : "PP giảng dạy hiện đại:"}
                 </strong>{" "}
                 {isEn
                   ? "slides, audio, video — clear, intuitive, and scientific."
-                  : "kết hợp slides, audio, video — dễ hiểu, bài bản, khoa học."}
+                  : "slides, audio, video — dễ hiểu, khoa học."}
               </li>
               <li>
-                <strong>{isEn ? "Well-equipped classrooms:" : "Phòng học hiện đại:"}</strong>{" "}
+                <strong>{isEn ? "Well-equipped classrooms:" : "Phòng học trang bị:"}</strong>{" "}
                 {isEn
                   ? "TV, projector, and air conditioning."
-                  : "trang bị đầy đủ TV, máy chiếu, điều hòa."}
+                  : "TV, máy chiếu, điều hòa."}
               </li>
             </ul>
           </section>
