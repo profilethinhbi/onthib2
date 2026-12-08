@@ -60,7 +60,7 @@ export default function TeacherAboutPage({ onBackToLogin }: TeacherAboutPageProp
             <div className="teacher-photo-frame">
               <img
                 src="/images/co-thanh-phuong.jpg"
-                alt="Tiến sĩ, Giảng viên chính Cô Thanh Phương"
+                alt="Cô Thanh Phương"
                 className="teacher-photo"
               />
             </div>
